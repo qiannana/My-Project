@@ -1,0 +1,10 @@
+- id: "1"
+  dbname: mrp
+  ipaddr: 121.37.202.30
+  port: "11644"
+  httpport: "11644"
+  tcpport: "11644"
+  database: default
+  dbuser: "215226"
+  dbpsw: gQCS%C9Xde
+  dbtype: clickhouse
